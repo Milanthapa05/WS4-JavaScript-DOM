@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Introduction</title>
+</head>
+<body>
+    <!-- Heading element -->
+    <h1 id="main-title">Welcome to DOM Scripting!</h1>
+
+    <!-- Paragraph element -->
+    <p class="intro-text">This is an introductory paragraph.</p>
+
+    <script>
+        // Access the heading by its ID
+        const titleElement = document.getElementById('main-title');
+        console.log('Title Element:', titleElement.textContent);
+
+        // Access paragraph(s) by their class name
+        const introParagraphs = document.getElementsByClassName('intro-text');
+        console.log('Intro Paragraphs:', introParagraphs[0].textContent);
+    </script>
+</body>
+</html>
